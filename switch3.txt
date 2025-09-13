@@ -1,0 +1,33 @@
+#include<stdio.h>
+int main(){
+  int m;
+if(scanf("%d",&m)!=1)return 0;
+switch(m){
+   case1:printf("january");
+break;
+   case2:printf("february");
+break;
+   case3:printf("march");
+break;
+   case4:printf("april");
+break;
+   case5:printf("may");
+break;
+   case6:printf("june");
+break;
+   case7:printf("july");
+break;
+   case8:printf("august");
+break;
+   case9:printf("septemper");
+break;
+   case10:printf("october");
+break;
+   case11:printf("november");
+break;
+   case12:printf("december");
+break;
+default:printf("invaild");
+}
+return 0;
+}
